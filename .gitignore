@@ -1,0 +1,23 @@
+# Logs de desarrollo y testing
+*.log
+test_output/
+backup_test/
+
+# Archivos temporales de PowerShell
+*.tmp
+*.temp
+
+# Archivos de configuración específicos del usuario
+config.local.ps1
+user-settings.ps1
+
+# Backups de prueba
+*_Backup_*/
+test_backup_*/
+
+# Archivos de Windows
+Thumbs.db
+Desktop.ini
+
+# Archivos del sistema
+.DS_Store
